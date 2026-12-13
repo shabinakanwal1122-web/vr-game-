@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Knockout Clash - VR and AR</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div id="menu">
+    <h1>KNOCKOUT CLASH</h1>
+    <p class="sub">Pick your fighter, then press <b>Play on screen</b>, or use the <b>VR</b> / <b>AR</b> buttons at the bottom of the screen.</p>
+    <div id="fighters"></div>
+    <button id="playBtn">PLAY ON SCREEN</button>
+    <p class="hint">
+      Desktop: <b>J</b> left jab, <b>K</b> right cross, <b>Space</b> alternates, hold <b>S</b> to block, drag to orbit.<br />
+      VR: swing the controllers at the opponent to punch. Bring both controllers up near your face to block.<br />
+      AR: point at a floor or table and press the trigger to place the ring.
+    </p>
+  </div>
+  <div id="fade"></div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
